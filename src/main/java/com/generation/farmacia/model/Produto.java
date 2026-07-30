@@ -14,6 +14,7 @@ import jakarta.persistence.ManyToOne;
 import jakarta.persistence.Table;
 import jakarta.validation.constraints.DecimalMax;
 import jakarta.validation.constraints.DecimalMin;
+import jakarta.validation.constraints.Min;
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.NotNull;
 import jakarta.validation.constraints.Size;
@@ -44,9 +45,8 @@ public class Produto {
 		@Column(length = 500)
 		private String foto;
 		
-		@NotBlank(message = "O atributo estoque é obrigatório!")
-		@Size(max = 255, message = "O atributo estoque deve ter no máximo 255 caracteres.")
-		@Column(length = 255)
+		@NotNull(message = "O atributo estoque é obrigatório!")
+		@Min(value = 0, message = "O estoque não pode ser negativo")		@Column(length = 255)
 		private Long estoque;
 
 		//OBJETO DA CLASSE CATEGORIA
