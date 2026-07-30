@@ -1,0 +1,1139 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Farmacia
+meta:
+  id: wrk_ef44d33d56354c76a59d0ac451c8c5af
+  created: 1785418190030
+  modified: 1785418190030
+  description: ""
+collection:
+  - name: Local
+    meta:
+      id: fld_9b7b6660d009482f9f97aaf065e82510
+      created: 1785426863642
+      modified: 1785426863642
+      sortKey: -1785426863642
+      description: ""
+    children:
+      - name: Produto
+        meta:
+          id: fld_090577d9c32b4c7083747bf30951a247
+          created: 1784725565242
+          modified: 1785426876780
+          sortKey: -1785426867041
+          description: ""
+        children:
+          - url: http://localhost:8080/produtos
+            name: Listar todos os Produtos
+            meta:
+              id: req_14ec975180534c7e836db35a40fd7340
+              created: 1784725569511
+              modified: 1785421280868
+              isPrivate: false
+              description: ""
+              sortKey: -1784725569511
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/produtos/2
+            name: Listar Produto por ID
+            meta:
+              id: req_ead10ff06d5d4d53ab65a98e6433ac4e
+              created: 1784725607310
+              modified: 1785421220573
+              isPrivate: false
+              description: ""
+              sortKey: -1784512810328
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/produtos/nome/k
+            name: Listar Produto por Nome
+            meta:
+              id: req_b7ebe75285be4445b9bd3fecd0acdc04
+              created: 1784725630066
+              modified: 1785421678292
+              isPrivate: false
+              description: ""
+              sortKey: -1784406430736.5
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/produtos
+            name: Criar Produto
+            meta:
+              id: req_4b5e81d97ad24666b88bbf31174fd5d2
+              created: 1784725652134
+              modified: 1785421343028
+              isPrivate: false
+              description: ""
+              sortKey: -1784353240940.75
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome": "RespiraBem Xarope",
+                	"foto": "-",
+                	"preco": "21.90",
+                	"estoque": "45",
+                	"categoria":{
+                		"id": 1
+                	}
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/produtos
+            name: Atualizar Produto
+            meta:
+              id: req_21fa640099384177af541113cb60edfd
+              created: 1784725752729
+              modified: 1785421353584
+              isPrivate: false
+              description: ""
+              sortKey: -1784326646042.875
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 12,
+                	"nome": "RespiraBem Xarope",
+                	"foto": "-",
+                	"preco": "21.90",
+                	"estoque": "40",
+                	"categoria":{
+                		"id": 1
+                	}
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/produtos/12
+            name: Deletar Produto por ID
+            meta:
+              id: req_d6ae372f4837455d8c68354c3a0b908a
+              created: 1784725776633
+              modified: 1785421363957
+              isPrivate: false
+              description: ""
+              sortKey: -1784326645942.875
+            method: DELETE
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/produtos/preco_maior/50
+            name: Listar Produto por Preço Maior Que
+            meta:
+              id: req_37c31cc5adbd495997bd9727904a3af8
+              created: 1784727124233
+              modified: 1785421324710
+              isPrivate: false
+              description: ""
+              sortKey: -1784379835838.625
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/produtos/preco_menor/20
+            name: Listar Produto por Preço Menor Que
+            meta:
+              id: req_e69915cfc6f74b4380e6d8feccaadb6b
+              created: 1784727131464
+              modified: 1785421694357
+              isPrivate: false
+              description: ""
+              sortKey: -1784366538389.6875
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Categoria
+        meta:
+          id: fld_017ced8d95194ff5a4c116feae9acade
+          created: 1784725795434
+          modified: 1785426874110
+          sortKey: -1785426866941
+          description: ""
+        children:
+          - url: http://localhost:8080/categorias/3
+            name: Deletar Categoria por ID
+            meta:
+              id: req_231c6f6ff7f34e5fbcf6942aefb77bf0
+              created: 1784725795434
+              modified: 1785421772377
+              isPrivate: false
+              description: ""
+              sortKey: -1784326645942.875
+            method: DELETE
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/categorias/3
+            name: Listar Categoria por ID
+            meta:
+              id: req_413e10af15f4430fb7f428891028049d
+              created: 1784725795434
+              modified: 1785421783994
+              isPrivate: false
+              description: ""
+              sortKey: -1784512810328
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/categorias
+            name: Criar Categoria
+            meta:
+              id: req_6b366f33bb5b4f30ae4c903ca2fd7ed4
+              created: 1784725795434
+              modified: 1785421405894
+              isPrivate: false
+              description: ""
+              sortKey: -1784353240940.75
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"tipo": "Higiene Pessoal"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/categorias/tipo/f
+            name: Listar Categoria por Tipo
+            meta:
+              id: req_7bc6ef67c3ef41599655ca7b96a310f3
+              created: 1784725795434
+              modified: 1785421396204
+              isPrivate: false
+              description: ""
+              sortKey: -1784406430736.5
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/categorias
+            name: Listar todas as Categorias
+            meta:
+              id: req_896443499a5b4cceaa6b07b1e390f170
+              created: 1784725795434
+              modified: 1785421376942
+              isPrivate: false
+              description: ""
+              sortKey: -1784725569511
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/categorias
+            name: Atualizar Categoria
+            meta:
+              id: req_964a3825a3d84df09952208d25689a54
+              created: 1784725795434
+              modified: 1785421411153
+              isPrivate: false
+              description: ""
+              sortKey: -1784326646042.875
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 3,
+                	"tipo": "Infantil - cuidados especiais"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Usuario
+        meta:
+          id: fld_bd636c9effe64deeaef170e668e52a05
+          created: 1785355688921
+          modified: 1785426878664
+          sortKey: -1785426867141
+          description: ""
+        children:
+          - url: http://localhost:8080/usuarios/cadastrar
+            name: Cadastrar Usuário
+            meta:
+              id: req_a14648e7a36f4a669528eba1ddd979c4
+              created: 1785355699595
+              modified: 1785421642619
+              isPrivate: false
+              description: ""
+              sortKey: -1785355699595
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome": "Manu",
+                	"email": "manu@gmail.com",
+                	"senha": "manu1234",
+                	"foto": "-",
+                	"cpf": "000.111.222-33"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/usuarios/logar
+            name: Autenticar Usuário
+            meta:
+              id: req_1c96d09b48874072b4170048908307cf
+              created: 1785355953545
+              modified: 1785425348523
+              isPrivate: false
+              description: ""
+              sortKey: -1785355953545
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"email": "root@root.com.br",
+                	"senha": "rootroot"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/usuarios/all
+            name: Consultar todos os Usuários
+            meta:
+              id: req_a028d8a8a9704b2981fb77df86512d06
+              created: 1785356046496
+              modified: 1785356283633
+              isPrivate: false
+              description: ""
+              sortKey: -1785356046496
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/usuarios/1
+            name: Consultar Usuário por ID
+            meta:
+              id: req_635637b3955149c59e037e7d54ed4a09
+              created: 1785356085480
+              modified: 1785420913947
+              isPrivate: false
+              description: ""
+              sortKey: -1785356000020.5
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: http://localhost:8080/usuarios/atualizar
+            name: Atualizar Dados do Usuário
+            meta:
+              id: req_800ab0c53296448da1573702a1862170
+              created: 1785356132536
+              modified: 1785425334638
+              isPrivate: false
+              description: ""
+              sortKey: -1785040634553
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 1,
+                	"nome": "Root",
+                	"email": "root@root.com.br",
+                	"senha": "rootroot",
+                	"foto": "-",
+                	"cpf": "000.111.222-35"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1c96d09b48874072b4170048908307cf',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+  - name: Render
+    meta:
+      id: fld_c40d06969e794404bf6d752308dc487c
+      created: 1785426901216
+      modified: 1785426901216
+      sortKey: -1785391276281.5
+      description: ""
+    children:
+      - name: Produto
+        meta:
+          id: fld_06b1f3e84d6647d9939a6bc23e51e392
+          created: 1785426901216
+          modified: 1785426901216
+          sortKey: -1785426867041
+          description: ""
+        children:
+          - url: https://farmacia-bblv.onrender.com/produtos
+            name: Listar todos os Produtos
+            meta:
+              id: req_2992e9f4b3bd42dca264c8be4f0455f6
+              created: 1785426901216
+              modified: 1785427473814
+              isPrivate: false
+              description: ""
+              sortKey: -1784725569511
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/produtos
+            name: Criar Produto
+            meta:
+              id: req_2e873b8da0ce4b69b41624d4df62ec51
+              created: 1785426901216
+              modified: 1785427765256
+              isPrivate: false
+              description: ""
+              sortKey: -1784353240940.75
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"nome": "Sabonete Clear Skin",
+                	"foto": "https://ik.imagekit.io/iibl43pgxp/produto_11.png",
+                	"preco": "19.90",
+                	"estoque": "500",
+                	"categoria": {
+                		"id": 2
+                	}
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/produtos
+            name: Atualizar Produto
+            meta:
+              id: req_56f6100b4520401781fa267d5d4c4e8f
+              created: 1785426901216
+              modified: 1785427768005
+              isPrivate: false
+              description: ""
+              sortKey: -1784326646042.875
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 12,
+                	"nome": "RespiraBem Xarope",
+                	"foto": "-",
+                	"preco": "21.90",
+                	"estoque": "40",
+                	"categoria":{
+                		"id": 1
+                	}
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/produtos/preco_menor/20
+            name: Listar Produto por Preço Menor Que
+            meta:
+              id: req_59bc25a6dd94416a869867e87cf4daef
+              created: 1785426901216
+              modified: 1785427118306
+              isPrivate: false
+              description: ""
+              sortKey: -1784366538389.6875
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/produtos/preco_maior/50
+            name: Listar Produto por Preço Maior Que
+            meta:
+              id: req_66be6d4c61a244b384c4594ef10eb4c7
+              created: 1785426901216
+              modified: 1785427112808
+              isPrivate: false
+              description: ""
+              sortKey: -1784379835838.625
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/produtos/2
+            name: Listar Produto por ID
+            meta:
+              id: req_9382e18d18cd4182bd150b4f8c0a6ca5
+              created: 1785426901216
+              modified: 1785427102220
+              isPrivate: false
+              description: ""
+              sortKey: -1784512810328
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/produtos/12
+            name: Deletar Produto por ID
+            meta:
+              id: req_bec816d1a8ae438cb76942963937669a
+              created: 1785426901216
+              modified: 1785427139207
+              isPrivate: false
+              description: ""
+              sortKey: -1784326645942.875
+            method: DELETE
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/produtos/nome/k
+            name: Listar Produto por Nome
+            meta:
+              id: req_fec8bb04b68245f4896b394c20b3ff1a
+              created: 1785426901216
+              modified: 1785427106996
+              isPrivate: false
+              description: ""
+              sortKey: -1784406430736.5
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Usuario
+        meta:
+          id: fld_0c6fe6b403624402beabe9ba6175aec8
+          created: 1785426901216
+          modified: 1785426901216
+          sortKey: -1785426867141
+          description: ""
+        children:
+          - url: https://farmacia-bblv.onrender.com/usuarios/logar
+            name: Autenticar Usuário
+            meta:
+              id: req_1538633e2d964417b46f56cc6e6c8726
+              created: 1785426901216
+              modified: 1785426960910
+              isPrivate: false
+              description: ""
+              sortKey: -1785355953545
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"email": "root@root.com.br",
+                	"senha": "rootroot"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/usuarios/all
+            name: Consultar todos os Usuários
+            meta:
+              id: req_2618dbbb772240f78356f8f7364125d2
+              created: 1785426901216
+              modified: 1785427087138
+              isPrivate: false
+              description: ""
+              sortKey: -1785356046496
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/usuarios/atualizar
+            name: Atualizar Dados do Usuário
+            meta:
+              id: req_9fe080905e71429fb2f90ceba86dd8b8
+              created: 1785426901216
+              modified: 1785426977255
+              isPrivate: false
+              description: ""
+              sortKey: -1785040634553
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 1,
+                	"nome": "Root",
+                	"email": "root@root.com.br",
+                	"senha": "rootroot",
+                	"foto": "-",
+                	"cpf": "000.111.222-35"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/usuarios/1
+            name: Consultar Usuário por ID
+            meta:
+              id: req_e9ec00625cd64913abf2714d114524c9
+              created: 1785426901216
+              modified: 1785426955899
+              isPrivate: false
+              description: ""
+              sortKey: -1785356000020.5
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/usuarios/cadastrar
+            name: Cadastrar Usuário
+            meta:
+              id: req_fd768dbbb16a4f2bbde035fd415b8f5a
+              created: 1785426901216
+              modified: 1785427581792
+              isPrivate: false
+              description: ""
+              sortKey: -1785355699595
+            method: POST
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 2,
+                	"nome": "Manuella",
+                	"email": "manu@gmail.com.br",
+                	"senha": "manu1234",
+                	"foto": "-",
+                	"cpf": "000.111.222-33"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+      - name: Categoria
+        meta:
+          id: fld_cfa6911bcbe44ee79d5f29e0b663f4a0
+          created: 1785426901216
+          modified: 1785426901216
+          sortKey: -1785426866941
+          description: ""
+        children:
+          - url: https://farmacia-bblv.onrender.com/categorias
+            name: Criar Categoria
+            meta:
+              id: req_0755ecc2590d46b5a56336eed3e5491f
+              created: 1785426901216
+              modified: 1785427271461
+              isPrivate: false
+              description: ""
+              sortKey: -1784353240940.75
+            method: POST
+            body:
+              mimeType: application/json
+              text: >-
+                {
+                	"tipo": "Cosmético - Produtos voltados para cuidados pessoais, beleza e higiene."
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/categorias
+            name: Listar todas as Categorias
+            meta:
+              id: req_0ea52c7e39a4461eb83f8492d802f2c9
+              created: 1785426901216
+              modified: 1785427144568
+              isPrivate: false
+              description: ""
+              sortKey: -1784725569511
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/categorias/3
+            name: Deletar Categoria por ID
+            meta:
+              id: req_8888874e155f4d1e89d2d0e119416ec5
+              created: 1785426901216
+              modified: 1785427174649
+              isPrivate: false
+              description: ""
+              sortKey: -1784326645942.875
+            method: DELETE
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/categorias/3
+            name: Listar Categoria por ID
+            meta:
+              id: req_c2107d3393574e0883f6562c3d1090d3
+              created: 1785426901216
+              modified: 1785427149031
+              isPrivate: false
+              description: ""
+              sortKey: -1784512810328
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/categorias/tipo/f
+            name: Listar Categoria por Tipo
+            meta:
+              id: req_d66a482e8b2b4373a4a9d195877f4c8d
+              created: 1785426901216
+              modified: 1785427154845
+              isPrivate: false
+              description: ""
+              sortKey: -1784406430736.5
+            method: GET
+            headers:
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+          - url: https://farmacia-bblv.onrender.com/categorias
+            name: Atualizar Categoria
+            meta:
+              id: req_d74a4c7536fb4a2dbd97d615d5bb44c8
+              created: 1785426901216
+              modified: 1785427168182
+              isPrivate: false
+              description: ""
+              sortKey: -1784326646042.875
+            method: PUT
+            body:
+              mimeType: application/json
+              text: |-
+                {
+                	"id": 3,
+                	"tipo": "Infantil - cuidados especiais"
+                }
+            headers:
+              - name: Content-Type
+                value: application/json
+              - name: Authorization
+                value: "{% response 'body', 'req_1538633e2d964417b46f56cc6e6c8726',
+                  'b64::JC50b2tlbg==::46b', 'never', 60 %}"
+                description: ""
+                disabled: false
+            settings:
+              renderRequestBody: true
+              encodeUrl: true
+              followRedirects: global
+              cookies:
+                send: true
+                store: true
+              rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_e800e3d187a244da84dd4811cc4d122e
+    created: 1784725469412
+    modified: 1784725469412
+environments:
+  name: Base Environment
+  meta:
+    id: env_89a3d848d31e44eb8289d5e2f30c8cbe
+    created: 1784725469401
+    modified: 1784725469401
+    isPrivate: false
