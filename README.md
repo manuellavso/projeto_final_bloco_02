@@ -13,7 +13,7 @@
 
 ## 1. Descrição
 
-A **Farmácia Saúde & Beleza API** é uma aplicação desenvolvida para realizar o gerenciamento de uma farmácia, permitindo o cadastro, consulta, atualização e remoção de produtos, categorias e usuários. 
+A **Farmácia API** é uma aplicação desenvolvida para realizar o gerenciamento de uma farmácia, permitindo o cadastro, consulta, atualização e remoção de produtos, categorias e usuários. 
 
 Este projeto foi desenvolvido como parte da avaliação **Performance Goal** do curso de formação da **Generation Brasil**, com o objetivo de aplicar na prática os conhecimentos adquiridos durante a formação em desenvolvimento backend utilizando **Java e Spring Boot**. 
 
@@ -257,15 +257,8 @@ Este repositório é parte de um projeto educacional, mas contribuições são s
 
 
 
-## 10. Projeto de Avaliação
 
-Este projeto foi desenvolvido como parte da avaliação **Performance Goal** do curso de formação da **Generation Brasil**. 
-
-A proposta da avaliação foi aplicar, na prática, os conhecimentos adquiridos durante a formação, utilizando conceitos de desenvolvimento Back-End, criação de APIs REST, persistência de dados, organização em camadas e boas práticas de programação. 
-
-
-
-## 11. Contato
+## 10. Contato
 
 Desenvolvido por [**Manuella Oliveira**](https://github.com/manuellavso) Para dúvidas, sugestões ou colaborações, entre em contato via GitHub ou abra uma issue!
 
