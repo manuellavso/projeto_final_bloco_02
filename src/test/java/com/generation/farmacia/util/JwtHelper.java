@@ -1,0 +1,47 @@
+package com.generation.farmacia.util;
+
+import java.util.Objects;
+
+import org.springframework.boot.resttestclient.TestRestTemplate;
+import org.springframework.http.HttpEntity;
+import org.springframework.http.HttpHeaders;
+import org.springframework.http.HttpMethod;
+import org.springframework.http.ResponseEntity;
+
+import com.generation.farmacia.model.UsuarioLogin;
+
+public class JwtHelper {//Classe utilitária
+	 
+    private JwtHelper() {}
+ 
+    public static String obterToken(TestRestTemplate testRestTemplate, String email, String senha) {
+        UsuarioLogin login = TestBuilder.criarUsuarioLogin(email, senha);
+        HttpEntity<UsuarioLogin> request = new HttpEntity<>(login);
+ 
+        ResponseEntity<UsuarioLogin> response = testRestTemplate
+            .exchange("/usuarios/logar", HttpMethod.POST, request, UsuarioLogin.class); 
+ 
+        UsuarioLogin body = response.getBody(); 
+        if (body != null && body.getToken() != null) { 
+            return body.getToken();
+        }
+ 
+        throw new RuntimeException("Falha no login: " + email + " - status: " + response.getStatusCode()); 
+    }
+ 
+    //Métodos para criar requisições
+    //Cria requisição com token e com corpo (Post and Put)
+    public static <T> HttpEntity<T> criarRequisicaoComToken(T body, String token) {
+        Objects.requireNonNull(token, "token não pode ser nulo");
+ 
+        HttpHeaders headers = new HttpHeaders();
+        String tokenLimpo = token.startsWith("Bearer ") ? token.substring(7) : token; 
+        headers.setBearerAuth(tokenLimpo); 
+        return new HttpEntity<>(body, headers); 
+    }
+ 
+    //Cria requisição com token sem corpo (Get and Delete)
+    public static HttpEntity<Void> criarRequisicaoComToken(String token) {
+        return criarRequisicaoComToken(null, token);
+    }
+}
